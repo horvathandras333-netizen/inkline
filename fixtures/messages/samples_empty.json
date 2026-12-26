@@ -1,0 +1,10 @@
+{
+ "message": "SAMPLES",
+ "type": 2,
+ "fields": {
+  "seq": 2,
+  "stroke_id": "0x1122334455667788",
+  "flags": 0,
+  "samples": []
+ }
+}

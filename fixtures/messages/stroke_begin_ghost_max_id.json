@@ -1,0 +1,16 @@
+{
+ "message": "STROKE_BEGIN",
+ "type": 1,
+ "fields": {
+  "seq": 4294967295,
+  "stroke_id": "0xffffffffffffffff",
+  "flags": 1,
+  "colour": [1, 2, 3, 4],
+  "min_width": 0.0,
+  "max_width": 0.009999999776482582,
+  "pressure_curve": 0.699999988079071,
+  "min_cutoff_hz": 3.0,
+  "beta": 0.0,
+  "d_cutoff_hz": 10.0
+ }
+}

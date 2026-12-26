@@ -1,0 +1,8 @@
+# Golden files stay byte for byte the same on every machine.
+fixtures/** -text
+
+# Shell scripts need LF, batch files need CRLF.
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary

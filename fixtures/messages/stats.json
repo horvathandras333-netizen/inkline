@@ -1,0 +1,12 @@
+{
+ "message": "STATS",
+ "type": 102,
+ "fields": {
+  "count": 2400,
+  "request_p50": 7.5,
+  "request_p95": 18.25,
+  "paint_p50": 8.100000381469727,
+  "paint_p95": 20.0,
+  "clock_error": 0.4000000059604645
+ }
+}

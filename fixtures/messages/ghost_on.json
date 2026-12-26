@@ -1,0 +1,7 @@
+{
+ "message": "GHOST",
+ "type": 65,
+ "fields": {
+  "on": true
+ }
+}

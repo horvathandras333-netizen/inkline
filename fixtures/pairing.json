@@ -1,0 +1,8 @@
+{
+ "phone_id": "00112233445566778899aabbccddeeff",
+ "nonce_a": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+ "nonce_b": "b0b1b2b3b4b5b6b7b8b9babbbcbdbebf",
+ "cert_fp": "f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0",
+ "commit": "039c3a3e99594f6de6b81b48261e8b1787080a5a4df387044ae0ef6cc4868108",
+ "code": "995878"
+}

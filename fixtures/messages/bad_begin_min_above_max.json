@@ -1,0 +1,4 @@
+{
+ "message": "MALFORMED",
+ "error": "min_width is above max_width"
+}

@@ -1,0 +1,10 @@
+{
+ "message": "PAIR_START",
+ "type": 128,
+ "fields": {
+  "version": 1,
+  "phone_id": "00112233445566778899aabbccddeeff",
+  "commit": "039c3a3e99594f6de6b81b48261e8b1787080a5a4df387044ae0ef6cc4868108",
+  "name": "Galaxy S24 Ultra"
+ }
+}

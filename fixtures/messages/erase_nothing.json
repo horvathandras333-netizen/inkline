@@ -1,0 +1,9 @@
+{
+ "message": "ERASE",
+ "type": 32,
+ "fields": {
+  "seq": 7,
+  "action_id": "0x1",
+  "stroke_ids": []
+ }
+}

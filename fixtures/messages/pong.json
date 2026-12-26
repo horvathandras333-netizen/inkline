@@ -1,0 +1,10 @@
+{
+ "message": "PONG",
+ "type": 101,
+ "fields": {
+  "ping_id": 12,
+  "sent_ns": "987654321000",
+  "received_ns": "5000000000000",
+  "answered_ns": "5000000025000"
+ }
+}

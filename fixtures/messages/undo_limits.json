@@ -1,0 +1,9 @@
+{
+ "message": "UNDO",
+ "type": 33,
+ "fields": {
+  "seq": 4294967295,
+  "action_id": "0xffffffffffffffff",
+  "revision": 4294967295
+ }
+}

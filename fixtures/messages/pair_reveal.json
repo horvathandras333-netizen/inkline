@@ -1,0 +1,7 @@
+{
+ "message": "PAIR_REVEAL",
+ "type": 130,
+ "fields": {
+  "nonce": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf"
+ }
+}

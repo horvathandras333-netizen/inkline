@@ -1,0 +1,8 @@
+{
+ "message": "TOOL_STATE",
+ "type": 64,
+ "fields": {
+  "size": 2,
+  "colour": [255, 91, 53, 255]
+ }
+}

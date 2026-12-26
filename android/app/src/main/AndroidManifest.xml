@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- To hear the announcements of PCs on the network. -->
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <!-- Only for the Wi-Fi lock that keeps the delay short while a PC is connected. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <!-- configChanges: without it a rotation makes a new activity in the middle of a
+         stroke, and a test then holds a dead one. -->
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/nothing_leaves"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.Inkline">
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="sensorLandscape">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- The same for tests, with what an ordinary launch can't ask for. Only adb and
+             Inkline itself may use it: no app that somebody installs can hold DUMP. -->
+        <activity-alias
+            android:name=".ForTests"
+            android:exported="true"
+            android:permission="android.permission.DUMP"
+            android:targetActivity=".MainActivity" />
+    </application>
+</manifest>

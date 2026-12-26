@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Inkline</string>
+    <string name="not_connected">Not connected</string>
+    <string name="connected">%1$s</string>
+    <string name="connected_by_cable">%1$s, by USB cable</string>
+    <string name="looking_for">Looking for %1$s</string>
+    <string name="replaced">Another phone is connected</string>
+    <string name="other_version">Update needed</string>
+
+    <string name="pair">Pair with a PC</string>
+    <string name="pair_explained">Start Inkline on the PC and choose “Pair a phone” in its tray menu. Then choose the PC here.</string>
+    <string name="forgotten_by_pc">The PC doesn’t know this phone any more. Choose “Pair a phone” in its tray menu, then choose the PC here.</string>
+    <string name="usb_cable">PC on the USB cable</string>
+    <string name="type_address">Type the PC’s address</string>
+    <string name="type_address_explained">Such as 192.168.1.10. Inkline’s tray menu on the PC shows it.</string>
+    <string name="connected_explained">Connected. What you draw appears on the PC.</string>
+    <string name="looking_explained">Not connected. Inkline keeps looking for the PC, and what you draw now follows later. If it doesn’t find it, check that Inkline runs there and that both are on the same network or cable.</string>
+    <string name="replaced_explained">Another phone has taken over the connection.</string>
+    <string name="other_version_explained">The versions of Inkline on the phone and the PC don’t fit together. Update both.</string>
+    <string name="other_pc_explained">Not connected. Another PC answered at this PC’s address, so Inkline didn’t send anything. If you have a new PC, forget this one and pair again.</string>
+    <string name="connect_again">Connect again</string>
+    <string name="forget">Forget this PC</string>
+
+    <string name="calling">Calling the PC</string>
+    <string name="calling_explained">The PC shows a code in a moment.</string>
+    <string name="type_code">Type the code</string>
+    <string name="type_code_explained">The PC shows it now.</string>
+    <plurals name="wrong_code">
+        <item quantity="one">That isn’t the code the PC shows. One try is left.</item>
+        <item quantity="other">That isn’t the code the PC shows. %1$d tries are left.</item>
+    </plurals>
+    <string name="code_matches">Code matches</string>
+    <string name="code_matches_explained">Now choose Allow on the PC.</string>
+    <string name="pairing_failed">Not paired</string>
+    <string name="no_answer">The PC didn’t answer. Check that Inkline runs there and that both are on the same network or cable. Windows Firewall may also keep the phone out: “Phone not connecting?” in Inkline’s tray menu shows what to do.</string>
+    <string name="pairing_closed">Pairing isn’t open on the PC. Choose “Pair a phone” in Inkline’s tray menu there, then try again.</string>
+    <string name="pairing_busy">The PC is pairing another phone. Try again when that is done.</string>
+    <string name="pairing_denied">Somebody chose Deny on the PC. To pair after all, open pairing there and try again.</string>
+    <string name="too_many_codes">The PC has shown too many codes. Open pairing again there.</string>
+    <string name="pairing_broke_off">The code was wrong, it took too long, or the PC couldn’t save this phone. Look at the PC, then try again.</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="connect">Connect</string>
+    <string name="erase_digit">Delete</string>
+
+    <string name="open_toolbar">Open the toolbar</string>
+    <string name="close_toolbar">Close the toolbar</string>
+    <string-array name="colours">
+        <item>Bone</item>
+        <item>Vermilion</item>
+        <item>Yellow</item>
+        <item>Green</item>
+        <item>Lapis</item>
+        <item>Ink</item>
+    </string-array>
+    <string-array name="sizes">
+        <item>Thin</item>
+        <item>Medium</item>
+        <item>Thick</item>
+    </string-array>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="clear">Clear</string>
+    <string name="save_picture">Save a picture on the PC</string>
+    <string name="saving_picture">Saving the picture</string>
+    <string name="picture_saved">Picture saved on the PC</string>
+    <string name="picture_failed">The PC couldn’t save the picture</string>
+    <string name="lost_drawing">The last drawing couldn’t be read. This is a new one.</string>
+    <string name="not_kept">The phone can’t save this drawing. Is its storage full?</string>
+    <string name="ghost">Ghost ink</string>
+    <string name="overlay">Overlay</string>
+    <string name="board">Board mode</string>
+
+    <string name="hud">Latency</string>
+    <string name="hud_empty">Draw to see the latency</string>
+    <string name="latency">%1$.1f ms</string>
+    <string name="hud_figures">asked, ms\np50 %1$.1f\np95 %2$.1f\npainted, ms\np50 %3$.1f\np95 %4$.1f</string>
+
+    <string name="record">Record</string>
+    <string name="recording">Recording</string>
+    <string name="record_explained">Saves what you draw as a file in %1$s. To replay it, drop the file on Inkline.exe on the PC.</string>
+    <string name="record_on">Recording to %1$s</string>
+    <string name="record_saved">Saved as %1$s</string>
+    <string name="record_failed">The recording stopped, because the phone couldn’t save it. Check that it has free space, then start again.</string>
+</resources>

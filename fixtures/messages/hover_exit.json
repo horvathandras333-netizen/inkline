@@ -1,0 +1,7 @@
+{
+ "message": "HOVER_EXIT",
+ "type": 5,
+ "fields": {
+  "t_ns": "5000000000002"
+ }
+}

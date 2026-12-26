@@ -1,0 +1,10 @@
+{
+ "message": "STROKE_END",
+ "type": 3,
+ "fields": {
+  "seq": 4294967295,
+  "stroke_id": "0xffffffffffffffff",
+  "sample_count": 4294967295,
+  "t_ns": "9223372036854775807"
+ }
+}

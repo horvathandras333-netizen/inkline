@@ -1,0 +1,10 @@
+{
+ "message": "WELCOME",
+ "type": 97,
+ "fields": {
+  "version": 1,
+  "known": true,
+  "last_seq": 4711,
+  "name": "STUDIO-PC"
+ }
+}

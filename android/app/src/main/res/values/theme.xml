@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Artifex Works -->
+    <color name="ultramarine">#0A2EE8</color>
+    <color name="ink">#0E0F13</color>
+    <color name="graphite">#1B1D24</color>
+    <color name="iron">#2A2D36</color>
+    <color name="bone">#F2F0EA</color>
+    <color name="mist">#C8CBD2</color>
+    <color name="vermilion">#FF5B35</color>
+    <color name="white">#FFFFFF</color>
+    <color name="highlight">#8796FF</color>
+    <color name="disabled">#4A4E57</color>
+
+    <style name="Theme.Inkline" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+    </style>
+</resources>

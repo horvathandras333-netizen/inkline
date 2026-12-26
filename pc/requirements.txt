@@ -1,0 +1,5 @@
+PySide6-Essentials==6.12.1
+websockets==17.4
+zeroconf==0.154.1
+cryptography==51.0.1
+tomlkit==0.15.3

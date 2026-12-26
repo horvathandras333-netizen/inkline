@@ -1,0 +1,9 @@
+{
+ "message": "CLEAR",
+ "type": 35,
+ "fields": {
+  "seq": 0,
+  "action_id": "0xc1ea",
+  "stroke_ids": ["0x1"]
+ }
+}

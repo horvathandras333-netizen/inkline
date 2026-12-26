@@ -1,0 +1,8 @@
+{
+ "message": "PAIR_RESULT",
+ "type": 132,
+ "fields": {
+  "token": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+  "name": "STUDIO-PC"
+ }
+}

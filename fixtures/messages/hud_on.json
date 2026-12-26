@@ -1,0 +1,7 @@
+{
+ "message": "HUD",
+ "type": 69,
+ "fields": {
+  "on": true
+ }
+}

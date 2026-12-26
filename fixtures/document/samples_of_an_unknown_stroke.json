@@ -1,0 +1,12 @@
+[
+ {"message": "SAMPLES", "type": 2, "fields": {"seq": 2, "stroke_id": "0xa1", "flags": 0, "samples": [["5000000000000", 0.0, 0.5, 0.5, 0.0, 0.0, 0], ["5000000000001", 0.10000000149011612, 0.5, 0.5, 0.0, 0.0, 0]]}},
+ {"message": "STROKE_END", "type": 3, "fields": {"seq": 3, "stroke_id": "0xa1", "sample_count": 2, "t_ns": "5000000000002"}},
+ {"visible": []},
+ {"message": "STROKE_BEGIN", "type": 1, "fields": {"seq": 4, "stroke_id": "0xb2", "flags": 0, "colour": [242, 240, 234, 255], "min_width": 0.0012499999720603228, "max_width": 0.004999999888241291, "pressure_curve": 0.699999988079071, "min_cutoff_hz": 3.0, "beta": 30.0, "d_cutoff_hz": 10.0}},
+ {"message": "SAMPLES", "type": 2, "fields": {"seq": 5, "stroke_id": "0xb2", "flags": 0, "samples": [["5000000000000", 0.0, 0.5, 0.5, 0.0, 0.0, 0], ["5000000000001", 0.10000000149011612, 0.5, 0.5, 0.0, 0.0, 0]]}},
+ {"message": "STROKE_END", "type": 3, "fields": {"seq": 6, "stroke_id": "0xb2", "sample_count": 2, "t_ns": "5000000000002"}},
+ {"message": "HOVER", "type": 4, "fields": {"t_ns": "5000000000000", "x": 0.5, "y": 0.5, "flags": 0}},
+ {"message": "HOVER_EXIT", "type": 5, "fields": {"t_ns": "5000000000000"}},
+ {"visible": ["0xb2"]},
+ {"complete": ["0xb2"]}
+]

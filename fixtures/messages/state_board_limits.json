@@ -1,0 +1,19 @@
+{
+ "message": "STATE",
+ "type": 71,
+ "fields": {
+  "mode": 1,
+  "overlay_shown": false,
+  "ghost": true,
+  "hud": false,
+  "ghost_seconds": 0.0,
+  "max_width_small": 9.999999974752427e-07,
+  "max_width_medium": 0.10000000149011612,
+  "max_width_large": 1.0,
+  "min_width_ratio": 0.0,
+  "pressure_curve": 0.10000000149011612,
+  "min_cutoff_hz": 0.5,
+  "beta": 0.0,
+  "d_cutoff_hz": 0.5
+ }
+}

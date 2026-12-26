@@ -1,0 +1,4 @@
+{
+ "message": "MALFORMED",
+ "error": "min_cutoff_hz is 0"
+}

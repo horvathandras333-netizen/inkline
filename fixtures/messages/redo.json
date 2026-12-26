@@ -1,0 +1,9 @@
+{
+ "message": "REDO",
+ "type": 34,
+ "fields": {
+  "seq": 10,
+  "action_id": "0x1122334455667788",
+  "revision": 2
+ }
+}

@@ -1,0 +1,27 @@
+[project]
+name = "inkline"
+version = "0.1.0"
+description = "The PC half of Inkline: shows what the pen draws on the phone"
+requires-python = ">=3.12,<3.13"
+# Dependencies are pinned in requirements.txt. Inkline is never installed with
+# pip: the worktrees share one .venv, and each must import its own code.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "../tools"]
+addopts = "-ra --strict-markers"
+# A test that hangs would leave its window and its hotkeys behind. This ends the run instead.
+faulthandler_timeout = 120
+faulthandler_exit_on_timeout = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "PT", "RUF"]
+allowed-confusables = ["×"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["desktop", "device", "golden", "inkline", "make_fixtures", "test_on_screen", "verify"]
+

@@ -1,0 +1,8 @@
+{
+ "message": "PING",
+ "type": 100,
+ "fields": {
+  "ping_id": 12,
+  "sent_ns": "987654321000"
+ }
+}

@@ -1,0 +1,4 @@
+{
+ "message": "MALFORMED",
+ "error": "ghost_seconds is below 0"
+}

@@ -1,0 +1,10 @@
+{
+ "message": "ACTION_STATES",
+ "type": 36,
+ "fields": {
+  "states": [
+   ["0x1122334455667788", 2, false],
+   ["0xffffffffffffffff", 1, true]
+  ]
+ }
+}

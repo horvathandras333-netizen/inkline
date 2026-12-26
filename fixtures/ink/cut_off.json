@@ -1,0 +1,13 @@
+{
+ "height": 720,
+ "background": "#111111",
+ "records": 63,
+ "visible": ["0x1"],
+ "probes": [
+  [0.3, 0.5, "ink"],
+  [0.48, 0.5, "ink"],
+  [0.55, 0.5, "clear"],
+  [0.85, 0.5, "clear"]
+ ],
+ "problem": "cut off"
+}

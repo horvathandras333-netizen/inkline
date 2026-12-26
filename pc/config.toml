@@ -1,0 +1,174 @@
+# Inkline on the PC: every setting with its default.
+#
+# This file ships with the app, so don't edit it for your own taste. What you
+# change is saved in %APPDATA%\Inkline\config.toml, and that file wins.
+
+[ink]
+# The three brush sizes: how wide a line gets at full pressure, as a share of
+# the target's height (0.005 is half a percent, about 7 pixels on 1440p).
+max_width_small = 0.0025
+max_width_medium = 0.005
+max_width_large = 0.01
+# How wide a line is with no pressure, as a share of its full width (0 to 1).
+min_width_ratio = 0.25
+# How width follows pressure. 1 is even, lower gives a wide line sooner.
+pressure_curve = 0.7
+
+[smoothing]
+# One-euro filter, in target heights and seconds. The PC sends these to the
+# phone, and every stroke carries the values it was drawn with.
+# Lower min_cutoff_hz: steadier slow lines, but the line trails the pen more.
+min_cutoff_hz = 3.0
+# Higher beta: the line follows a fast pen more closely.
+beta = 30.0
+# How fast the filter notices that the pen changes speed.
+d_cutoff_hz = 10.0
+
+[monitor]
+# The monitor the overlay covers. Inkline fills these three in when you pick a
+# monitor in the tray menu. Left empty, it uses the primary monitor. They hold
+# the monitor's own identity, because Windows changes the display numbers.
+path = ""
+model = ""
+name = ""
+# After a monitor is switched on or off: how long nothing must change before
+# Inkline looks for its monitor again, in milliseconds.
+settle_ms = 400
+
+[hover]
+# The ring that shows where the pen is before it touches. Sizes are in pixels
+# on a monitor at 100 % scaling and grow with the scaling.
+ring_size = 18.0
+line_width = 2.0
+colour = "#8796FF"
+# The same while the pen erases.
+erasing_size = 30.0
+erasing_colour = "#FF5B35"
+# A thin edge on both sides of the ring, so that it shows on any background.
+edge_width = 1.0
+edge_colour = "#0E0F13"
+# The ring hides when nothing has been heard from the pen for this many seconds.
+hide_after_s = 1.0
+
+[latency]
+# How many of the newest pen samples the latency figures cover (240 a second).
+samples = 2400
+
+[memory]
+# Python tidies up its memory only when no ink has arrived for this many
+# seconds, because that can take longer than a frame.
+tidy_after_s = 2.0
+
+[replay]
+# How long a replayed recording stays on the screen after its last stroke.
+hold_s = 3.0
+
+[connection]
+# The port phones connect to. The firewall rule and the phone app use 47800 too.
+port = 47800
+# The name phones see. Left empty, it is the name of this PC.
+name = ""
+# Whether phones can connect over the LAN. If false, only over a USB cable.
+lan = true
+# Whether this PC tells phones on the LAN where it is. If false, the address has
+# to be typed in on the phone.
+discovery = true
+# How often Inkline looks whether the network has changed, in seconds.
+network_check_s = 10.0
+# How many connections may be open at once that haven't said yet who they are: from one
+# address, and from all of them together.
+strangers = 8
+strangers_in_all = 64
+# How long a new connection may take to say who it is, in seconds.
+first_message_s = 5.0
+# How long a phone may take to say goodbye, in seconds. Quitting waits this long at
+# most for a phone that is out of range.
+close_s = 1.0
+# A connection that has been silent for this many seconds is closed.
+silence_s = 5.0
+# The clocks are compared with some questions at once at the start, and then one
+# every so many seconds. The best answer of the last clock_window_s counts. The
+# phone takes 5 silent seconds for a broken connection, so ask more often.
+ping_every_s = 1.0
+pings_at_start = 10
+clock_window_s = 30.0
+
+[pairing]
+# How long pairing stays open after you choose it, in seconds.
+open_s = 180.0
+# How many codes can be shown in that time.
+codes = 5
+# How long a phone may take for its automatic answer, in seconds.
+reveal_s = 10.0
+
+[usb]
+# Whether a phone on a USB cable is connected through adb.
+enabled = true
+# The path of adb.exe. Left empty, Inkline looks in ANDROID_HOME, in the usual
+# folder of the Android SDK and in PATH.
+adb = ""
+# Only for tests: use the adb device with this name and no other, also when it is
+# connected over Wi-Fi.
+only = ""
+# How long to wait before the next try when adb stops, or when a phone gets no
+# tunnel, in seconds.
+retry_s = 3.0
+# How often Inkline looks whether the tunnels are still there, in seconds.
+check_s = 15.0
+# How long adb may take for an answer, in seconds.
+answer_s = 10.0
+# How long quitting waits for adb at most, in seconds.
+goodbye_s = 2.0
+
+[ghost]
+# Ghost ink: how many seconds after the pen was lifted a stroke has faded out.
+seconds = 3.0
+# How often it is drawn again while it fades, in times a second.
+steps_per_s = 60
+
+[board]
+# Board mode: a normal window with a plain background, for lessons and for OBS.
+# Sizes are in pixels at 100 % scaling. The phone takes on the window's shape.
+colour = "#111111"
+# Ink that can hardly be told from that colour is shown in this one instead, as the phone
+# does with its black pen. The contrast goes from 1, the same colour, to 21, black and white.
+least_contrast = 1.5
+instead = "#747882"
+width = 1280
+height = 720
+min_width = 320
+min_height = 180
+# While the window is being resized the drawing is only stretched. It is worked
+# out again when nothing has changed for this many milliseconds.
+settle_ms = 150
+
+[png]
+# Where saved pictures go. Names between % signs are Windows' own variables.
+folder = '%USERPROFILE%\Pictures\Inkline'
+
+[hotkeys]
+# These work whatever program is in front, so choose what no game uses: Ctrl,
+# Alt, Shift or Win, one or more of them, then a letter, a digit or F1 to F24,
+# all joined with +. Leave one empty to do without it. Ctrl+Alt is also AltGr:
+# with a letter that types something there, that key would no longer type it.
+overlay = "Ctrl+Alt+Shift+H"
+clear = "Ctrl+Alt+Shift+C"
+undo = "Ctrl+Alt+Shift+Z"
+redo = "Ctrl+Alt+Shift+Y"
+ghost = "Ctrl+Alt+Shift+G"
+mode = "Ctrl+Alt+Shift+B"
+next_monitor = "Ctrl+Alt+Shift+M"
+save_png = "Ctrl+Alt+Shift+S"
+hud = "Ctrl+Alt+Shift+L"
+
+[hud]
+# How often the latency figures are worked out, in seconds.
+every_s = 1.0
+# Size of the text and distance from the corner, in pixels at 100 % scaling.
+text_size = 13.0
+margin = 24.0
+text_colour = "#F2F0EA"
+ground_colour = "#1B1D24"
+# A 95th percentile above this many milliseconds is shown in the other colour.
+good_p95_ms = 35.0
+slow_colour = "#FF5B35"

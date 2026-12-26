@@ -1,0 +1,7 @@
+{
+ "message": "MODE",
+ "type": 66,
+ "fields": {
+  "mode": 1
+ }
+}

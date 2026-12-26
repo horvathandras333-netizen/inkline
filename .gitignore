@@ -1,0 +1,34 @@
+# Output of the checks
+logs/
+evidence/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Android and Gradle
+.gradle/
+local.properties
+*.keystore
+*.jks
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Secrets and pairing tokens
+.env
+*.env
+*token*.json
+*secret*
+.devdata/
+*.pem
+*.key
+paired*.json

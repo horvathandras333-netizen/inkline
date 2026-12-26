@@ -1,0 +1,8 @@
+{
+ "message": "REFUSED",
+ "type": 98,
+ "fields": {
+  "reason": 200,
+  "version": 65535
+ }
+}

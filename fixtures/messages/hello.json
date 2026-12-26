@@ -1,0 +1,11 @@
+{
+ "message": "HELLO",
+ "type": 96,
+ "fields": {
+  "version": 1,
+  "phone_id": "00112233445566778899aabbccddeeff",
+  "token": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+  "drawing_id": "0xd4a8",
+  "name": "Galaxy S24 Ultra"
+ }
+}
